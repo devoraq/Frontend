@@ -1,0 +1,25 @@
+{
+  "common": {
+    "welcome": "Welcome to Devora",
+    "continue": "Continue",
+    "back": "Back",
+    "submit": "Submit"
+  },
+  "auth": {
+    "register": "Register",
+    "login": "Login",
+    "email": "Email",
+    "phone": "Phone",
+    "password": "Password",
+    "continueWithPhone": "Continue with Phone",
+    "continueWithEmail": "Continue with Email",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithGitHub": "Continue with GitHub",
+    "enterVerificationCode": "Enter verification code"
+  },
+  "errors": {
+    "unauthorized": "Unauthorized access",
+    "forbidden": "Access forbidden",
+    "notFound": "Page not found"
+  }
+}

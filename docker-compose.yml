@@ -1,0 +1,36 @@
+services:
+  backend:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: devora-backend
+    environment:
+      - DB_TYPE=sqlite
+      - DB_PATH=/data/devora.db
+      - JWT_SECRET=your-super-secret-jwt-key-change-in-production
+    ports:
+      - "8080:8080"
+    volumes:
+      - backend_data:/data
+    networks:
+      - devora-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: devora-frontend
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8080
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - devora-network
+
+volumes:
+  backend_data:
+
+networks:
+  devora-network:

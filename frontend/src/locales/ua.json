@@ -1,0 +1,25 @@
+{
+  "common": {
+    "welcome": "Ласкаво просимо до Devora",
+    "continue": "Продовжити",
+    "back": "Назад",
+    "submit": "Надіслати"
+  },
+  "auth": {
+    "register": "Реєстрація",
+    "login": "Увійти",
+    "email": "Електронна пошта",
+    "phone": "Телефон",
+    "password": "Пароль",
+    "continueWithPhone": "Продовжити з телефоном",
+    "continueWithEmail": "Продовжити з поштою",
+    "continueWithGoogle": "Продовжити з Google",
+    "continueWithGitHub": "Продовжити з GitHub",
+    "enterVerificationCode": "Введіть код підтвердження"
+  },
+  "errors": {
+    "unauthorized": "Неавторизований доступ",
+    "forbidden": "Доступ заборонено",
+    "notFound": "Сторінку не знайдено"
+  }
+}
